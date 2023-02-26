@@ -1,6 +1,6 @@
 ```SQL
 CREATE TABLE users (
-  id int SERIAL NOT NULL PRIMARY KEY,
+  id SERIAL NOT NULL PRIMARY KEY,
   name varchar(255) NOT NULL,
   rating int DEFAULT 1000 NOT NULL,
   password varchar(255) NOT NULL,
