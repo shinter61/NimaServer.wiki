@@ -4,5 +4,6 @@ CREATE TABLE users (
   name varchar(255) NOT NULL,
   rating int DEFAULT 1000 NOT NULL,
   password varchar(255) NOT NULL,
+  updated_at TIMESTAMP,
 );
 ```
