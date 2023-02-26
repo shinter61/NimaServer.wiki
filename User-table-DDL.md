@@ -1,3 +1,5 @@
+User table　の作成
+
 ```SQL
 CREATE TABLE users (
   id SERIAL NOT NULL,
